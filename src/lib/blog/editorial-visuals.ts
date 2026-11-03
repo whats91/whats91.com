@@ -2,6 +2,22 @@ import type { EditorialVisual } from "@/components/blog/EditorialGuideArticle";
 
 const images = "/images/blog";
 
+export const conversationAnalyticsSunsetVisual: EditorialVisual = {
+  eyebrow: "Cloud API reporting guide",
+  heroSquare: `${images}/whatsapp-conversation-analytics-sunset-november-2026/cover-hero-square-editorial-2026-10-watermarked.webp`,
+  quickLinks: ["dates-and-scope", "which-field-to-use", "migration-checklist"],
+  focusSectionId: "migration-checklist",
+  figureEyebrow: "Reporting migration",
+  figureTitle: "Audit the old field, then compare evidence",
+  figureIntro: "Conversation counts and delivered-message pricing need different labels, units and checks.",
+  mobileFigure: `${images}/whatsapp-conversation-analytics-sunset-november-2026/reporting-migration-mobile-editorial-2026-10-watermarked.webp`,
+  cards: [
+    { title: "Inventory", text: "Find every scheduled query that requests conversation_analytics." },
+    { title: "Select", text: "Choose message activity or pricing metrics for each report." },
+    { title: "Reconcile", text: "Compare the new unit and approximate cost with billing evidence." },
+  ],
+};
+
 export const marketingMessagesMigrationVisual: EditorialVisual = {
   eyebrow: "Cloud API migration guide",
   heroSquare: `${images}/whatsapp-cloud-api-marketing-messages-sunset-2027/cover-hero-square-editorial-2026-10-watermarked.webp`,

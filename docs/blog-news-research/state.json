@@ -1,14 +1,13 @@
 {
   "timezone": "Asia/Kolkata",
-  "nextDueDate": "2026-10-25",
+  "nextDueDate": "2026-11-06",
   "status": "pending",
   "attempts": [],
   "lastCycle": {
-    "dueDate": "2026-10-22",
-    "finishedAt": "2026-10-22T06:27:01.349Z",
-    "status": "completed",
-    "log": "docs/blog-news-research/2026-10-22.md",
-    "slug": "whatsapp-cloud-api-marketing-messages-sunset-2027"
+    "dueDate": "2026-11-03",
+    "finishedAt": "2026-11-03T11:03:52.338Z",
+    "status": "skipped",
+    "log": "docs/blog-news-research/2026-11-03.md"
   },
   "coverage": [
     {
@@ -30,6 +29,11 @@
       "slug": "whatsapp-cloud-api-marketing-messages-sunset-2027",
       "dueDate": "2026-10-22",
       "log": "docs/blog-news-research/2026-10-22.md"
+    },
+    {
+      "slug": "whatsapp-conversation-analytics-sunset-november-2026",
+      "dueDate": "2026-10-31",
+      "log": "docs/blog-news-research/2026-10-31.md"
     }
   ]
 }

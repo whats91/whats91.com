@@ -12,6 +12,14 @@ const root = path.resolve("public/images/blog");
 const logoPath = path.resolve("public/logo.svg");
 const jobs = [
   {
+    dir: "whatsapp-conversation-analytics-sunset-november-2026",
+    source: "cover-hero-square-editorial-2026-10-watermarked.webp",
+    title: ["Analytics", "Update"],
+    detail: "Reporting · Nov 2026",
+    background: "#EAF3E9",
+    titleSizes: [94, 105],
+  },
+  {
     dir: "whatsapp-cloud-api-marketing-messages-sunset-2027",
     source: "cover-hero-square-editorial-2026-10-watermarked.webp",
     title: ["Marketing", "Messages"],

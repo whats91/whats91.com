@@ -3,6 +3,7 @@ import { octoberPricingGuide, octoberPricingImages } from "./october-pricing-gui
 import { directSendGuide } from "./direct-send-guide";
 import { accountModelGuide } from "./account-model-guide";
 import { marketingMessagesMigrationGuide } from "./marketing-messages-migration-guide";
+import { conversationAnalyticsSunsetGuide } from "./conversation-analytics-sunset-guide";
 import { mcpNewsGuide } from "./mcp-news-guide";
 import { sheetsGuide, benefitsGuide, guideMarkdown } from "./erp-guides";
 import { rolloutGuides } from "./rollout-guides";
@@ -50,6 +51,29 @@ export interface BlogPostMeta {
 
 // All posts metadata - lightweight for listing page
 export const blogPosts: BlogPostMeta[] = [
+  {
+    id: "16",
+    editorial: { stage: "pending-human-review", evidenceCheckedAt: "2026-10-31", mediaCapturedAt: "2026-10-31", history: [] },
+    slug: conversationAnalyticsSunsetGuide.slug,
+    title: conversationAnalyticsSunsetGuide.title,
+    excerpt: conversationAnalyticsSunsetGuide.description,
+    category: "WhatsApp API",
+    tags: ["WhatsApp API", "Cloud API", "Analytics", "Pricing", "2026"],
+    authorId: "1",
+    publishedAt: "2026-10-31",
+    readingTime: 7,
+    isFeatured: false,
+    coverImage: conversationAnalyticsSunsetGuide.cover?.src,
+    thumbnailImage: "/images/blog/whatsapp-conversation-analytics-sunset-november-2026/listing-thumbnail-v3-2026-10.webp",
+    coverAlt: conversationAnalyticsSunsetGuide.cover?.alt,
+    coverCaption: conversationAnalyticsSunsetGuide.cover?.caption,
+    content: guideMarkdown(conversationAnalyticsSunsetGuide),
+    seo: {
+      title: "WhatsApp Conversation Analytics Ends 1 November 2026",
+      description: conversationAnalyticsSunsetGuide.description,
+      keywords: ["WhatsApp conversation_analytics deprecated", "WhatsApp pricing_analytics", "WhatsApp analytics November 2026"],
+    },
+  },
   {
     id: "15",
     editorial: { stage: "pending-human-review", evidenceCheckedAt: "2026-10-22", mediaCapturedAt: "2026-10-22", history: [] },

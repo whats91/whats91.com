@@ -4,8 +4,8 @@ import { dataRightsDocument } from "@/lib/legal/documents";
 import { generatePageMetadata } from "@/lib/seo/config";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Data Rights and Grievance Procedure | Whats91",
-  description: "How to request access, correction, erasure, consent withdrawal, or privacy grievance support from Whats91.",
+  title: "App Data Deletion and Data Rights | Whats91",
+  description: "Request deletion of a Whats91 app organisation account and learn about retained data, privacy rights, and grievance support.",
   path: "/data-rights",
 });
 

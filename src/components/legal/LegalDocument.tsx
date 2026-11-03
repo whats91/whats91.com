@@ -60,6 +60,21 @@ export function LegalDocument({ document }: LegalDocumentProps) {
                   <span>{document.status}</span>
                 </div>
               ) : null}
+
+              {document.featuredAction ? (
+                <div className="mt-7 flex flex-wrap items-center gap-4 print:hidden">
+                  <a
+                    href={document.featuredAction.href}
+                    className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-brand-700 px-5 py-3 font-semibold text-white shadow-sm transition-colors hover:bg-brand-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2"
+                  >
+                    <Mail className="h-4 w-4" aria-hidden="true" />
+                    {document.featuredAction.label}
+                  </a>
+                  {document.featuredAction.description ? (
+                    <p className="max-w-sm text-sm leading-6 text-text-secondary">{document.featuredAction.description}</p>
+                  ) : null}
+                </div>
+              ) : null}
             </div>
           </div>
         </header>
@@ -109,10 +124,46 @@ export function LegalDocument({ document }: LegalDocumentProps) {
                         ))}
                       </ul>
                     ) : null}
+                    {section.table ? (
+                      <div>
+                        <div className="space-y-3 sm:hidden" aria-label={section.table.caption}>
+                          {section.table.rows.map(([category, treatment, retention]) => (
+                            <div key={category} className="rounded-xl border border-border bg-card p-4">
+                              <h3 className="font-semibold text-text-primary">{category}</h3>
+                              <p className="mt-2">{treatment}</p>
+                              <p className="mt-3 border-t border-border pt-3 text-sm"><span className="font-semibold text-text-primary">{section.table?.columns[2]}:</span> {retention}</p>
+                            </div>
+                          ))}
+                        </div>
+                        <div role="region" aria-label={section.table.caption} tabIndex={0} className="hidden overflow-x-auto rounded-xl border border-border bg-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 sm:block">
+                          <table className="w-full min-w-[660px] border-collapse text-left text-sm leading-6">
+                            <caption className="sr-only">{section.table.caption}</caption>
+                            <thead className="bg-brand-50 text-text-primary">
+                              <tr>{section.table.columns.map((column) => <th key={column} scope="col" className="border-b border-border px-4 py-3 font-semibold">{column}</th>)}</tr>
+                            </thead>
+                            <tbody>
+                              {section.table.rows.map(([category, treatment, retention]) => (
+                                <tr key={category} className="align-top border-t border-border first:border-t-0">
+                                  <th scope="row" className="w-1/4 px-4 py-4 font-semibold text-text-primary">{category}</th>
+                                  <td className="w-[38%] px-4 py-4">{treatment}</td>
+                                  <td className="px-4 py-4">{retention}</td>
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    ) : null}
                     {section.note ? (
                       <div className="rounded-lg border border-info-border bg-info-soft px-4 py-3 text-sm leading-6 text-text-secondary">
                         <strong className="text-text-primary">Important:</strong> {section.note}
                       </div>
+                    ) : null}
+                    {section.action ? (
+                      <a href={section.action.href} className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-brand-700 px-4 py-2 font-semibold text-white transition-colors hover:bg-brand-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2">
+                        <Mail className="h-4 w-4" aria-hidden="true" />
+                        {section.action.label}
+                      </a>
                     ) : null}
                   </div>
                 </section>
