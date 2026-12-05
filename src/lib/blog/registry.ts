@@ -4,6 +4,8 @@ import { directSendGuide } from "./direct-send-guide";
 import { accountModelGuide } from "./account-model-guide";
 import { marketingMessagesMigrationGuide } from "./marketing-messages-migration-guide";
 import { conversationAnalyticsSunsetGuide } from "./conversation-analytics-sunset-guide";
+import { qualityBasedCallingGuide } from "./quality-based-calling-guide";
+import { callingQualityRatingGuide } from "./calling-quality-rating-guide";
 import { mcpNewsGuide } from "./mcp-news-guide";
 import { sheetsGuide, benefitsGuide, guideMarkdown } from "./erp-guides";
 import { rolloutGuides } from "./rollout-guides";
@@ -51,6 +53,52 @@ export interface BlogPostMeta {
 
 // All posts metadata - lightweight for listing page
 export const blogPosts: BlogPostMeta[] = [
+  {
+    id: "18",
+    editorial: { stage: "pending-human-review", evidenceCheckedAt: "2026-11-22", mediaCapturedAt: "2026-11-22", history: [] },
+    slug: callingQualityRatingGuide.slug,
+    title: callingQualityRatingGuide.title,
+    excerpt: callingQualityRatingGuide.description,
+    category: "WhatsApp API",
+    tags: ["WhatsApp API", "Cloud API", "Calling API", "Quality Rating", "2026"],
+    authorId: "1",
+    publishedAt: "2026-11-22",
+    readingTime: 6,
+    isFeatured: false,
+    coverImage: callingQualityRatingGuide.cover?.src,
+    thumbnailImage: "/images/blog/whatsapp-calling-quality-rating-november-2026/listing-thumbnail-v3-2026-11.webp",
+    coverAlt: callingQualityRatingGuide.cover?.alt,
+    coverCaption: callingQualityRatingGuide.cover?.caption,
+    content: guideMarkdown(callingQualityRatingGuide),
+    seo: {
+      title: "WhatsApp Calling Quality Rating: November 2026 Guide",
+      description: callingQualityRatingGuide.description,
+      keywords: ["WhatsApp calling quality rating", "CALLING_QUALITY_UPDATE webhook", "calling_quality_rating", "WhatsApp Calling API quality"],
+    },
+  },
+  {
+    id: "17",
+    editorial: { stage: "pending-human-review", evidenceCheckedAt: "2026-11-09", mediaCapturedAt: "2026-11-09", history: [] },
+    slug: qualityBasedCallingGuide.slug,
+    title: qualityBasedCallingGuide.title,
+    excerpt: qualityBasedCallingGuide.description,
+    category: "WhatsApp API",
+    tags: ["WhatsApp API", "Cloud API", "Calling API", "Business Calls", "2026"],
+    authorId: "1",
+    publishedAt: "2026-11-09",
+    readingTime: 6,
+    isFeatured: false,
+    coverImage: qualityBasedCallingGuide.cover?.src,
+    thumbnailImage: "/images/blog/whatsapp-quality-based-business-calling-november-2026/listing-thumbnail-v3-2026-11.webp",
+    coverAlt: qualityBasedCallingGuide.cover?.alt,
+    coverCaption: qualityBasedCallingGuide.cover?.caption,
+    content: guideMarkdown(qualityBasedCallingGuide),
+    seo: {
+      title: "WhatsApp Quality-Based Business Calls: November 2026 Guide",
+      description: qualityBasedCallingGuide.description,
+      keywords: ["WhatsApp quality-based calling", "business-initiated calls November 2026", "WhatsApp Calling API limits", "permanent call permission"],
+    },
+  },
   {
     id: "16",
     editorial: { stage: "pending-human-review", evidenceCheckedAt: "2026-10-31", mediaCapturedAt: "2026-10-31", history: [] },

@@ -12,6 +12,24 @@ const root = path.resolve("public/images/blog");
 const logoPath = path.resolve("public/logo.svg");
 const jobs = [
   {
+    dir: "whatsapp-calling-quality-rating-november-2026",
+    source: "cover-hero-square-editorial-2026-11-watermarked.webp",
+    target: "listing-thumbnail-v3-2026-11.webp",
+    title: ["Calling", "Quality"],
+    detail: "Rating · Nov 2026",
+    background: "#EAF3E9",
+    titleSizes: [99, 101],
+  },
+  {
+    dir: "whatsapp-quality-based-business-calling-november-2026",
+    source: "cover-hero-square-editorial-2026-11-watermarked.webp",
+    target: "listing-thumbnail-v3-2026-11.webp",
+    title: ["Business", "Calling"],
+    detail: "Eligibility · Nov 2026",
+    background: "#EAF3E9",
+    titleSizes: [89, 108],
+  },
+  {
     dir: "whatsapp-conversation-analytics-sunset-november-2026",
     source: "cover-hero-square-editorial-2026-10-watermarked.webp",
     title: ["Analytics", "Update"],
@@ -156,7 +174,7 @@ const logo = await fadedLogo();
 const selectedDir = process.argv[2];
 for (const job of jobs.filter((item) => !selectedDir || item.dir === selectedDir)) {
   const sourcePath = path.join(root, job.dir, job.source);
-  const targetPath = path.join(root, job.dir, "listing-thumbnail-v3-2026-10.webp");
+  const targetPath = path.join(root, job.dir, job.target ?? "listing-thumbnail-v3-2026-10.webp");
   const source = await sharp(sourcePath)
     .resize(imageWidth, height, { fit: "cover", position: job.imagePosition ?? "centre" })
     .toBuffer();

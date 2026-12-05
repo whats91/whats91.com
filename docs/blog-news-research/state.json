@@ -1,13 +1,13 @@
 {
   "timezone": "Asia/Kolkata",
-  "nextDueDate": "2026-11-06",
+  "nextDueDate": "2026-12-08",
   "status": "pending",
   "attempts": [],
   "lastCycle": {
-    "dueDate": "2026-11-03",
-    "finishedAt": "2026-11-03T11:03:52.338Z",
+    "dueDate": "2026-12-05",
+    "finishedAt": "2026-12-05T06:01:23.033Z",
     "status": "skipped",
-    "log": "docs/blog-news-research/2026-11-03.md"
+    "log": "docs/blog-news-research/2026-12-05.md"
   },
   "coverage": [
     {
@@ -34,6 +34,16 @@
       "slug": "whatsapp-conversation-analytics-sunset-november-2026",
       "dueDate": "2026-10-31",
       "log": "docs/blog-news-research/2026-10-31.md"
+    },
+    {
+      "slug": "whatsapp-quality-based-business-calling-november-2026",
+      "dueDate": "2026-11-09",
+      "log": "docs/blog-news-research/2026-11-09.md"
+    },
+    {
+      "slug": "whatsapp-calling-quality-rating-november-2026",
+      "dueDate": "2026-11-22",
+      "log": "docs/blog-news-research/2026-11-22.md"
     }
   ]
 }

@@ -2,6 +2,38 @@ import type { EditorialVisual } from "@/components/blog/EditorialGuideArticle";
 
 const images = "/images/blog";
 
+export const callingQualityRatingVisual: EditorialVisual = {
+  eyebrow: "Calling API monitoring guide",
+  heroSquare: `${images}/whatsapp-calling-quality-rating-november-2026/cover-hero-square-editorial-2026-11-watermarked.webp`,
+  quickLinks: ["announcement-and-scope", "read-the-rating", "api-and-webhook"],
+  focusSectionId: "api-and-webhook",
+  figureEyebrow: "Calling quality monitor",
+  figureTitle: "Read the number, then review the change",
+  figureIntro: "A rating transition is an early signal; verify the current API value and any actual restriction.",
+  mobileFigure: `${images}/whatsapp-calling-quality-rating-november-2026/quality-monitor-mobile-editorial-2026-11-watermarked.webp`,
+  cards: [
+    { title: "Read", text: "Check the exact number's current calling quality rating." },
+    { title: "Observe", text: "Capture account_update transitions for that number." },
+    { title: "Review", text: "Check feedback and restriction state before responding." },
+  ],
+};
+
+export const qualityBasedCallingVisual: EditorialVisual = {
+  eyebrow: "Calling API eligibility guide",
+  heroSquare: `${images}/whatsapp-quality-based-business-calling-november-2026/cover-hero-square-editorial-2026-11-watermarked.webp`,
+  quickLinks: ["announcement-and-rollout", "user-control", "limits-and-pilot"],
+  focusSectionId: "limits-and-pilot",
+  figureEyebrow: "Calling readiness",
+  figureTitle: "Check access, user choice and limit",
+  figureIntro: "The new model applies only to an enrolled number and still depends on the user's calling controls.",
+  mobileFigure: `${images}/whatsapp-quality-based-business-calling-november-2026/calling-checks-mobile-editorial-2026-11-watermarked.webp`,
+  cards: [
+    { title: "Enroll", text: "Confirm the exact phone number and country are eligible for quality-based calling." },
+    { title: "Respect", text: "Check whether the user declined or revoked permanent call permission." },
+    { title: "Observe", text: "Record the applicable tier and separate ringing from an answered call." },
+  ],
+};
+
 export const conversationAnalyticsSunsetVisual: EditorialVisual = {
   eyebrow: "Cloud API reporting guide",
   heroSquare: `${images}/whatsapp-conversation-analytics-sunset-november-2026/cover-hero-square-editorial-2026-10-watermarked.webp`,
