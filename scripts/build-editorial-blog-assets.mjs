@@ -4,6 +4,15 @@ import sharp from "sharp";
 
 // Run one slug at a time, after its generated sources and copy have been reviewed.
 const jobs = {
+  "whatsapp-inr-billing-migration-december-2026": {
+    evidence: "whatsapp-inr-billing-migration-2026-12-11",
+    stamp: "2026-12",
+    cover: "hero-square.png",
+    coverEvidence: true,
+    body: "body-desktop.png",
+    bodyEvidence: true,
+    bodyTarget: "migration-checks-editorial-2026-12-watermarked.webp",
+  },
   "busy-erp-google-sheets-integration-complete-guide": {
     evidence: "busy-erp-google-sheets-redesign-2026-10-02",
     cover: "cover.webp",
@@ -65,12 +74,13 @@ const job = jobs[slug];
 if (!job) throw new Error(`Provide one configured blog slug; received ${slug || "none"}`);
 const root = path.resolve("public/images/blog", job.rootDir ?? slug);
 const evidence = path.resolve("docs/evidence", job.evidence);
+const stamp = job.stamp ?? "2026-10";
 const logo = await readFile("public/logo.svg");
 const outputs = [
-  { input: path.join(job.coverEvidence ? evidence : root, job.cover), output: "cover-refined-2026-10-watermarked.webp", width: 1200, height: 630, left: 1060, top: 502, mark: 88 },
-  { input: path.join(evidence, "hero-square.png"), output: "cover-hero-square-2026-10-watermarked.webp", width: 1000, height: 1000, left: 862, top: 860, mark: 80, plain: "cover-hero-square-2026-10.webp" },
+  { input: path.join(job.coverEvidence ? evidence : root, job.cover), output: `cover-refined-${stamp}-watermarked.webp`, width: 1200, height: 630, left: 1060, top: 502, mark: 88 },
+  { input: path.join(evidence, "hero-square.png"), output: `cover-hero-square-${stamp}-watermarked.webp`, width: 1000, height: 1000, left: 862, top: 860, mark: 80, plain: `cover-hero-square-${stamp}.webp` },
   { input: path.join(job.bodyEvidence ? evidence : root, job.body), output: job.bodyTarget, width: 1440, height: 810, left: 1302, top: 681, mark: 88 },
-  { input: path.join(evidence, "body-mobile.png"), output: "body-mobile-refined-2026-10-watermarked.webp", width: 900, height: 1125, left: 774, top: 998, mark: 76 },
+  { input: path.join(evidence, "body-mobile.png"), output: `body-mobile-refined-${stamp}-watermarked.webp`, width: 900, height: 1125, left: 774, top: 998, mark: 76 },
   ...(job.extra ? [{ input: path.join(root, job.extra), output: job.extraTarget, width: 1440, height: 810, left: 1302, top: 681, mark: 88 }] : []),
 ];
 

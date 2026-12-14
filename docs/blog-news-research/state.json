@@ -1,13 +1,14 @@
 {
   "timezone": "Asia/Kolkata",
-  "nextDueDate": "2026-12-08",
+  "nextDueDate": "2026-12-14",
   "status": "pending",
   "attempts": [],
   "lastCycle": {
-    "dueDate": "2026-12-05",
-    "finishedAt": "2026-12-05T06:01:23.033Z",
-    "status": "skipped",
-    "log": "docs/blog-news-research/2026-12-05.md"
+    "dueDate": "2026-12-11",
+    "finishedAt": "2026-12-11T11:19:12.546Z",
+    "status": "completed",
+    "log": "docs/blog-news-research/2026-12-11.md",
+    "slug": "whatsapp-inr-billing-migration-december-2026"
   },
   "coverage": [
     {
@@ -44,6 +45,11 @@
       "slug": "whatsapp-calling-quality-rating-november-2026",
       "dueDate": "2026-11-22",
       "log": "docs/blog-news-research/2026-11-22.md"
+    },
+    {
+      "slug": "whatsapp-inr-billing-migration-december-2026",
+      "dueDate": "2026-12-11",
+      "log": "docs/blog-news-research/2026-12-11.md"
     }
   ]
 }

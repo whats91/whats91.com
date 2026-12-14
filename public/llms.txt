@@ -54,6 +54,7 @@ These are qualified explanations and setup examples. A listed workflow does not 
 
 Article bodies carry the same qualified guides and supporting references as their reader pages. Published/material-update dates follow source history; a documentation-check or request time is separate. Attribution and human review remain pending. Historical synthetic arithmetic is not a current rate card or quote.
 
+- [WhatsApp INR billing migration: the 31 December 2026 India deadline](/blog/whatsapp-inr-billing-migration-december-2026) — [Markdown](/api/md/blog-whatsapp-inr-billing-migration-december-2026), [public passages](/api/mcp/pages/blog-whatsapp-inr-billing-migration-december-2026).
 - [WhatsApp calling quality rating: read the signal and webhook](/blog/whatsapp-calling-quality-rating-november-2026) — [Markdown](/api/md/blog-whatsapp-calling-quality-rating-november-2026), [public passages](/api/mcp/pages/blog-whatsapp-calling-quality-rating-november-2026).
 - [WhatsApp quality-based business calls: eligibility and user control](/blog/whatsapp-quality-based-business-calling-november-2026) — [Markdown](/api/md/blog-whatsapp-quality-based-business-calling-november-2026), [public passages](/api/mcp/pages/blog-whatsapp-quality-based-business-calling-november-2026).
 - [WhatsApp conversation analytics ends 1 November 2026: what to change](/blog/whatsapp-conversation-analytics-sunset-november-2026) — [Markdown](/api/md/blog-whatsapp-conversation-analytics-sunset-november-2026), [public passages](/api/mcp/pages/blog-whatsapp-conversation-analytics-sunset-november-2026).

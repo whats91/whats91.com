@@ -2,6 +2,22 @@ import type { EditorialVisual } from "@/components/blog/EditorialGuideArticle";
 
 const images = "/images/blog";
 
+export const inrBillingMigrationVisual: EditorialVisual = {
+  eyebrow: "Cloud API billing guide",
+  heroSquare: `${images}/whatsapp-inr-billing-migration-december-2026/cover-hero-square-2026-12-watermarked.webp`,
+  quickLinks: ["dates-and-eligibility", "what-migration-copies", "migration-checklist"],
+  focusSectionId: "migration-checklist",
+  figureEyebrow: "INR migration review",
+  figureTitle: "Check the clone before switching billing",
+  figureIntro: "Keep the phone mapping, copied assets and new payment method visible at cutover.",
+  mobileFigure: `${images}/whatsapp-inr-billing-migration-december-2026/body-mobile-refined-2026-12-watermarked.webp`,
+  cards: [
+    { title: "Scope", text: "Confirm Sold-To country and every affected Messaging Account." },
+    { title: "Clone", text: "Compare templates, Flows, permissions and identifiers." },
+    { title: "Deliver", text: "Verify INR funding and actual message delivery after cutover." },
+  ],
+};
+
 export const callingQualityRatingVisual: EditorialVisual = {
   eyebrow: "Calling API monitoring guide",
   heroSquare: `${images}/whatsapp-calling-quality-rating-november-2026/cover-hero-square-editorial-2026-11-watermarked.webp`,

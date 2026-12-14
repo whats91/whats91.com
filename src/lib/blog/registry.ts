@@ -7,6 +7,7 @@ import { conversationAnalyticsSunsetGuide } from "./conversation-analytics-sunse
 import { qualityBasedCallingGuide } from "./quality-based-calling-guide";
 import { callingQualityRatingGuide } from "./calling-quality-rating-guide";
 import { mcpNewsGuide } from "./mcp-news-guide";
+import { inrBillingMigrationGuide } from "./inr-billing-migration-guide";
 import { sheetsGuide, benefitsGuide, guideMarkdown } from "./erp-guides";
 import { rolloutGuides } from "./rollout-guides";
 import { contentDates } from "@/lib/content/dates";
@@ -53,6 +54,29 @@ export interface BlogPostMeta {
 
 // All posts metadata - lightweight for listing page
 export const blogPosts: BlogPostMeta[] = [
+  {
+    id: "19",
+    editorial: { stage: "pending-human-review", evidenceCheckedAt: "2026-12-11", mediaCapturedAt: "2026-12-11", history: [] },
+    slug: inrBillingMigrationGuide.slug,
+    title: inrBillingMigrationGuide.title,
+    excerpt: inrBillingMigrationGuide.description,
+    category: "WhatsApp API",
+    tags: ["WhatsApp API", "Cloud API", "Billing", "INR Migration", "2026"],
+    authorId: "1",
+    publishedAt: "2026-12-11",
+    readingTime: 7,
+    isFeatured: false,
+    coverImage: inrBillingMigrationGuide.cover?.src,
+    thumbnailImage: "/images/blog/whatsapp-inr-billing-migration-december-2026/listing-thumbnail-v3-2026-12.webp",
+    coverAlt: inrBillingMigrationGuide.cover?.alt,
+    coverCaption: inrBillingMigrationGuide.cover?.caption,
+    content: guideMarkdown(inrBillingMigrationGuide),
+    seo: {
+      title: "WhatsApp INR Billing Migration: 31 December 2026 Deadline",
+      description: inrBillingMigrationGuide.description,
+      keywords: ["WhatsApp INR billing migration", "WhatsApp Messaging Account INR deadline", "Meta India billing localization 2026", "WhatsApp currency migration API"],
+    },
+  },
   {
     id: "18",
     editorial: { stage: "pending-human-review", evidenceCheckedAt: "2026-11-22", mediaCapturedAt: "2026-11-22", history: [] },

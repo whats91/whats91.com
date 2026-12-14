@@ -12,6 +12,15 @@ const root = path.resolve("public/images/blog");
 const logoPath = path.resolve("public/logo.svg");
 const jobs = [
   {
+    dir: "whatsapp-inr-billing-migration-december-2026",
+    source: "cover-hero-square-2026-12-watermarked.webp",
+    target: "listing-thumbnail-v3-2026-12.webp",
+    title: ["INR Billing", "Migration"],
+    detail: "India · 31 Dec 2026",
+    background: "#EAF3E9",
+    titleSizes: [83, 91],
+  },
+  {
     dir: "whatsapp-calling-quality-rating-november-2026",
     source: "cover-hero-square-editorial-2026-11-watermarked.webp",
     target: "listing-thumbnail-v3-2026-11.webp",
