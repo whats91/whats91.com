@@ -103,6 +103,9 @@ export function LegalDocument({ document }: LegalDocumentProps) {
             <div className="rounded-xl border border-brand-200 bg-brand-50 p-4 text-sm leading-6 text-brand-950 sm:p-5">
               <strong className="font-semibold">Plain-language guide.</strong> Headings and summaries help navigation, but do not replace the full text or a signed customer agreement.
             </div>
+            <div className="mt-3 rounded-xl border border-border bg-card p-4 text-sm leading-6 text-text-secondary sm:p-5">
+              <strong className="font-semibold text-text-primary">Company identity update · 17 December 2026.</strong> Whats91 is owned by Velirden Technologies LLP, which handles new bookings. Wilford Technology remains the operator for existing arrangements during the transition. The operational transition is planned for 31 March 2027. For a particular transaction, the agreement, order or invoice identifies the applicable entity. The policy text below remains as issued. <Link href="/about" className="underline text-brand-primary">Company details</Link>
+            </div>
 
             <div className="mt-3 divide-y divide-border">
               {document.sections.map((section, index) => (

@@ -185,6 +185,7 @@ export function generateOrganizationSchema() {
     "@context": "https://schema.org", "@type": "Organization",
     "@id": `${siteConfig.url}/#organization`, name: siteConfig.name,
     url: siteConfig.url, logo: `${siteConfig.url}/logo.svg`,
+    parentOrganization: { "@type": "Organization", name: "Velirden Technologies LLP", url: "https://velirden.com/company" },
   };
 }
 

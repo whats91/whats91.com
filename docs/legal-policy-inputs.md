@@ -4,6 +4,12 @@ This is the single internal factual-input sheet for public legal and trust pages
 
 Last technical inventory review: 2026-09-29. This is not owner approval of pending legal facts.
 
+## Owner identity decision — 17 December 2026
+
+The owner confirmed that Whats91 is now owned by Velirden Technologies LLP and that Velirden handles new customer bookings. Wilford Technology remains the existing service operator during the transition; existing arrangements may transition gradually. The operational transition is planned for 31 March 2027. For a particular customer transaction, the agreement, order or invoice identifies the applicable entity. This decision does not establish that all existing agreements, invoices, collections, taxes or data roles have transferred.
+
+Velirden's public legal name, registered office, email and phone were checked against its published [company](https://velirden.com/company) and [contact](https://velirden.com/contact) pages on 17 December 2026. Whats91's listed support details and Wilford-era office remain published. The September policy text remains as issued with a dated current-identity note; a separate owner/legal review is needed before changing its operative contracting and privacy terms.
+
 ## Confirmed from the current website
 
 - Brand: Whats91

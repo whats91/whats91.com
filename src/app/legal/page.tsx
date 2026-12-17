@@ -55,9 +55,11 @@ export default function LegalCenterPage() {
                 Find the documents that govern Whats91 services, explain data handling, set responsible-messaging rules, and show where a disclosure is still being factually verified.
               </p>
               <div className="mt-6 flex flex-wrap gap-3 text-sm text-text-secondary">
-                <span className="rounded-full border border-border bg-card px-3 py-1.5">Operated by Wilford Technology</span>
+                <span className="rounded-full border border-border bg-card px-3 py-1.5">Owned by Velirden Technologies LLP</span>
+                <span className="rounded-full border border-border bg-card px-3 py-1.5">Existing operator: Wilford Technology</span>
                 <span className="rounded-full border border-border bg-card px-3 py-1.5">Last legal review: 25 Sep 2026</span>
               </div>
+              <p className="mt-5 max-w-2xl text-sm leading-6 text-text-secondary">As of 17 December 2026, new bookings are handled by Velirden Technologies LLP. The operational transition is planned for 31 March 2027. Existing arrangements may transition gradually; the agreement, order or invoice identifies the applicable entity. <Link href="/about" className="underline text-brand-primary">Company details</Link></p>
             </div>
           </div>
         </header>

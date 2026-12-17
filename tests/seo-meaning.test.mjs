@@ -12,13 +12,15 @@ const config = load('src/lib/seo/config.ts');
 const seo2 = load('src/lib/seo/seo2.ts');
 const encoded = value => JSON.parse(JSON.stringify(value));
 
-test('global graph identifies only the website brand, with resolved stable IDs and no assumed identity relations', () => {
+test('global graph identifies the website brand and its owner without unrelated identity claims', () => {
   const { SEOJsonLD, OrganizationJsonLD } = load('src/components/seo/JsonLD.tsx');
   const html = renderToStaticMarkup(createElement(SEOJsonLD));
   const graph = [...html.matchAll(/<script[^>]*>(.*?)<\/script>/gs)].map(m => JSON.parse(m[1]));
   assert.deepEqual(graph.map(n => n['@type']), ['Organization', 'WebSite']);
   assert.equal(graph[1].publisher['@id'], graph[0]['@id']);
-  for (const n of graph) for (const field of ['foundingDate','legalName','parentOrganization','sameAs','address','contactPoint','offers','featureList','author']) assert.equal(n[field], undefined);
+  assert.deepEqual(graph[0].parentOrganization, {'@type':'Organization',name:'Velirden Technologies LLP',url:'https://velirden.com/company'});
+  for (const n of graph) for (const field of ['foundingDate','legalName','sameAs','address','contactPoint','offers','featureList','author']) assert.equal(n[field], undefined);
+  assert.equal(graph[1].parentOrganization, undefined);
   assert.ok(!renderToStaticMarkup(createElement(OrganizationJsonLD, {})).includes('foundingDate'));
 });
 

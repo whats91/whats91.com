@@ -237,7 +237,7 @@ export function Footer() {
         <div className="mt-10 sm:mt-12 md:mt-14 pt-6 sm:pt-8 border-t border-border/60 flex flex-col sm:flex-row justify-between items-center gap-4">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
             <p className="text-xs sm:text-sm text-text-muted text-center sm:text-left">
-              © {new Date().getFullYear()} Whats91. All rights reserved. Owned and operated by Wilford Technology.
+              © {new Date().getFullYear()} Whats91. All rights reserved. Owned by Velirden Technologies LLP. New bookings: Velirden. Wilford Technology remains the operator for existing arrangements during the transition. <Link href="/about" className="underline underline-offset-2 hover:text-brand-primary">Company details</Link>.
             </p>
             <div className="flex items-center gap-1.5 text-xs text-text-muted">
               <Tag className="h-3 w-3" aria-hidden="true" />
